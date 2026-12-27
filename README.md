@@ -12,6 +12,7 @@
   Maharashtra, India
 </p>
 
+---
 ## About Me
 
 I'm a **BSc Data Science student at Dr. Babasaheb Ambedkar Marathwada University (BAMU)**, interested in data science, software development and solving real-world problems through technology.
