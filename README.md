@@ -1,149 +1,146 @@
-# 👋 Hello, I'm Mohit Kadam
+# MOHIT KADAM
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Data+Science+Undergraduate;Python+%7C+SQL+%7C+Data+Analytics;Building+Solutions+Through+Technology;Turning+Ideas+Into+Real+Projects](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Data+Science+Undergraduate;Python+%7C+SQL+%7C+Data+Analytics;Building+Solutions+Through+Technology;Turning+Ideas+Into+Real+Projects)" alt="Introduction animation"/> \</p>
+### Data Science • Software Development • Problem Solving
 
-\<p align="center">   \<a href="[https://github.com/mohitkadam-ds](https://github.com/mohitkadam-ds)">     \<img src="[https://img.shields.io/badge/GitHub-mohitkadam--ds-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-mohitkadam--ds-181717?style=for-the-badge\&logo=github)"/>   \</a>   \<img src="[https://img.shields.io/badge/EDUCATION-BSc%20Data%20Science-2563EB?style=for-the-badge](https://img.shields.io/badge/EDUCATION-BSc%20Data%20Science-2563EB?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/OPEN_TO-Internships-16A34A?style=for-the-badge](https://img.shields.io/badge/OPEN_TO-Internships-16A34A?style=for-the-badge)"/> \</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Data+Science+Undergraduate;Python+%7C+SQL+%7C+Data+Analytics;Building+Technology+That+Solves+Problems;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Data+Science+Undergraduate;Python+%7C+SQL+%7C+Data+Analytics;Building+Technology+That+Solves+Problems;Always+Learning.+Always+Building)." alt="Introduction"/> \</p>
 
----
-
-## 🧑‍💻 WHO AM I?
-
-I'm **Mohit Kadam**, a third-semester BSc Data Science student at **Dr. Babasaheb Ambedkar Marathwada University (BAMU), Maharashtra, India**.
-
-I'm interested in the intersection of data, programming and technology. I enjoy understanding problems, designing solutions and turning ideas into functional projects.
-
-Rather than limiting myself to theoretical learning, I focus on practical implementation through academic projects, experimentation and collaborative development.
-
-**What drives me:**
-
-- 📊 Discovering meaningful insights from data.
-- 🐍 Building solutions using Python.
-- 🗄️ Working with databases and SQL.
-- 🤖 Exploring machine learning and intelligent systems.
-- ⚙️ Developing applications that solve practical problems.
+\<p align="center">   \<a href="mailto\:mohitkadam252\@gmail.com">Contact\</a>   \&nbsp; · \&nbsp;   \<a href="[https://github.com/mohitkadam-ds](https://github.com/mohitkadam-ds)">GitHub\</a>   \&nbsp; · \&nbsp;   Maharashtra, India \</p>
 
 ---
 
-## ⚡ TECHNOLOGY TOOLKIT
+## ABOUT
 
-### Programming & Databases
+I'm Mohit, a **BSc Data Science undergraduate at Dr. Babasaheb Ambedkar Marathwada University (BAMU)**.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,mysql,php](https://skillicons.dev/icons?i=python,mysql,php)" alt="Programming technologies"/> \</p>
+I am interested in building practical solutions at the intersection of data, software and technology.
 
-### Data Science & Analytics
+I enjoy working through the complete problem-solving process — understanding a problem, designing a solution, developing the system and improving it through testing.
 
-\<p>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/> \</p>
+Currently exploring:
 
-### Development Tools
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" alt="Development tools"/> \</p>
+- Data Science and Analytical Problem Solving
+- Python Programming and SQL
+- Machine Learning and Data Visualization
+- Database Design and Backend Development
+- Data Engineering Fundamentals
 
 ---
 
-## 🚀 PROJECTS I'VE BUILT
+## TECHNICAL EXPERTISE
 
-A selection of practical projects focused on solving real-world problems.
+| Domain            | Technologies                |
+| ----------------- | --------------------------- |
+| Programming       | Python, SQL, PHP            |
+| Data Analysis     | Pandas, NumPy               |
+| Visualization     | Matplotlib, Power BI, Excel |
+| Database          | MySQL                       |
+| Development Tools | Git, GitHub, VS Code        |
 
-### 01 / VITACITY
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,mysql,php,git,github,vscode](https://skillicons.dev/icons?i=python,mysql,php,git,github,vscode)" alt="Technology icons"/> \</p>
+
+---
+
+## SELECTED PROJECTS
+
+### 01. VITACITY
 
 **Smart Parking & Urban Nervous System**
 
-\<sub>SMART CITY · PARKING MANAGEMENT · HACKATHON PROJECT\</sub>
+`SMART CITY` `PHP` `MYSQL` `JAVASCRIPT` `HACKATHON`
 
-A citizen-centric smart parking concept designed to improve urban parking management through connected workflows and intelligent decision-making.
+A citizen-powered smart parking and urban intelligence platform designed to address parking inefficiencies and improve city mobility.
 
-**Key features and concepts:**
+**Core modules**
 
-- Parking discovery and booking workflows.
-- QR-based vehicle identification.
-- GPS-enabled vehicle tracking concepts.
-- Parking occupancy and payment management.
-- Multi-agent architecture:
-  - Observer — monitors parking activity.
-  - Memory — stores recurring patterns.
-  - Decision — identifies potential congestion and misuse.
-  - Action — initiates alerts and recommendations.
+- PARKSYNC — parking discovery, booking and occupancy management.
+- CIVICASSIST — citizen-powered civic reporting.
+- URBAN NERVOUS SYSTEM — behavioural data and urban intelligence.
+- Four-agent architecture — Observer, Memory, Decision and Action.
 
-🏆 Participated in SAMVED 2026 and progressed through three hackathon rounds.
-
-### 02 / ROOTWISE
-
-**Tree Plantation Monitoring System**
-
-\<sub>ENVIRONMENTAL TECHNOLOGY · WEB DEVELOPMENT · DATABASE MANAGEMENT\</sub>
-
-A web-based platform designed to improve the long-term monitoring and maintenance of planted trees without relying on IoT hardware.
-
-**Key features:**
-
-- Tree registration and plantation tracking.
-- Growth observations and monitoring records.
-- Citizen reporting and verification.
-- Field-worker task assignment.
-- Role-based access and administration.
-- Maintenance history and reporting.
-
-### 03 / TRANSIT TRACE
-
-**Public Transport Lost & Found System**
-
-\<sub>PUBLIC TRANSPORT · MATCHING SYSTEM · WEB APPLICATION\</sub>
-
-A digital lost-and-found platform designed to connect passengers' lost-item reports with found-item records.
-
-**Key features:**
-
-- Lost-item and found-item reporting.
-- Matching engine for identifying potential matches.
-- Passenger and operations interfaces.
-- Item recovery workflow.
+**Achievement:** Team Tech Titans progressed to Round 3 of SAMVED 2026.
 
 ---
 
-## 📚 ACADEMIC & TECHNICAL WORK
+### 02. ROOTWISE
 
-| Project                     | Focus Area          |
+**Tree Plantation Monitoring System**
+
+`WEB DEVELOPMENT` `PHP` `MYSQL` `ENVIRONMENTAL TECHNOLOGY`
+
+A platform designed to monitor planted trees and coordinate long-term maintenance without IoT hardware.
+
+**Core modules**
+
+- Tree registration and location tracking.
+- Growth observations and monitoring.
+- Citizen reports and verification.
+- Field-worker task assignment.
+- Maintenance workflows and role-based administration.
+
+---
+
+### 03. TRANSIT TRACE
+
+**Public Transport Lost & Found System**
+
+`PHP` `MYSQL` `MATCHING ENGINE`
+
+A digital platform that connects lost-item reports with found-item records to improve the recovery process.
+
+**Core modules**
+
+- Passenger lost-item reporting.
+- Operations-side found-item management.
+- Matching engine for potential matches.
+- Item recovery workflows.
+
+---
+
+## DATA SCIENCE & ACADEMIC WORK
+
+| Project                     | Technical Focus     |
 | --------------------------- | ------------------- |
-| Titanic Survival Prediction | Machine Learning    |
-| Exploratory Data Analysis   | Data Analytics      |
+| Titanic Survival Prediction | Classification      |
+| Exploratory Data Analysis   | Data Exploration    |
 | Data Preprocessing          | Data Cleaning       |
 | Data Science Modeling       | Predictive Modeling |
 | CPU Scheduling Algorithms   | Operating Systems   |
 
----
-
-## 📊 GITHUB ACTIVITY
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mohitkadam-ds&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mohitkadam-ds\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohitkadam-ds&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mohitkadam-ds\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages"/> \</p>
+**Explore my repositories:** [GitHub Projects](https://github.com/mohitkadam-ds?tab=repositories)
 
 ---
 
-## 🎯 CURRENT LEARNING JOURNEY
+## GITHUB INSIGHTS
 
-I'm continuously improving my technical foundations and exploring new areas.
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=mohitkadam-ds&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mohitkadam-ds\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" width="95%" alt="GitHub statistics"/> \</p>
 
-- Python programming and problem-solving.
-- SQL and relational database management.
-- Data analysis and visualization.
-- Machine learning fundamentals.
-- Data engineering concepts.
-- Software architecture and development practices.
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohitkadam-ds&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mohitkadam-ds\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages"/> \</p>
 
 ---
 
-## 🤝 LET'S CONNECT
+## CURRENT DIRECTION
 
-I'm interested in internship opportunities, collaborative projects and opportunities to learn from people working in technology.
+My focus is on strengthening my technical foundations and becoming better at building reliable, useful software.
+
+- Improving Python and SQL.
+- Developing stronger analytical skills.
+- Exploring machine learning.
+- Understanding database architecture.
+- Learning data engineering practices.
+- Building and documenting end-to-end projects.
+
+---
+
+## LET'S CONNECT
+
+Interested in technology, collaborative projects, internships and opportunities to learn.
+
+**Mohit Kadam**
+
+[Email](mailto\:mohitkadam252@gmail.com) · [GitHub](https://github.com/mohitkadam-ds)
+
+---
 
 \<p align="center">
-&#x20; \<a href="mailto\:mohitkadam252\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/mohitkadam-ds](https://github.com/mohitkadam-ds)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Explore%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<i>"Build with curiosity. Learn through experience. Create with purpose."\</i>
+&#x20; \<i>Think deeply. Build intelligently. Keep improving.\</i>
 \</p>
