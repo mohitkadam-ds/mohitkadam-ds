@@ -112,7 +112,10 @@ Explore more projects in my [GitHub repositories](https://github.com/mohitkadam-
 
 ## GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=mohitkadam-ds&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mohitkadam-ds\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohitkadam-ds&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mohitkadam-ds\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohitkadam-ds&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohitkadam-ds&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</p>
 
 ---
 
