@@ -2,17 +2,15 @@
 
 ### Data Science Undergraduate | Python Developer | Aspiring Data Engineer
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Turning+Data+Into+Insights;Building+Practical+Software+Solutions;Python+%7C+SQL+%7C+PHP+%7C+MySQL;Learning%2C+Building%2C+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Turning+Data+Into+Insights;Building+Practical+Software+Solutions;Python+%7C+SQL+%7C+PHP+%7C+MySQL;Learning%2C+Building%2C+Improving)" alt="Typing introduction" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Turning+Data+Into+Insights;Building+Practical+Software+Solutions;Python+%7C+SQL+%7C+PHP+%7C+MySQL;Learning%2C+Building%2C+Improving" alt="Typing introduction" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="mailto\:mohitkadam252\@gmail.com">Email\</a> ·
-&#x20; \<a href="[https://github.com/mohitkadam-ds](https://github.com/mohitkadam-ds)">GitHub\</a> ·
-&#x20; Maharashtra, India
-\</p>
-
----
+<p align="center">
+  <a href="mailto:mohitkadam252@gmail.com">Email</a> ·
+  <a href="https://github.com/mohitkadam-ds">GitHub</a> ·
+  Maharashtra, India
+</p>
 
 ## About Me
 
