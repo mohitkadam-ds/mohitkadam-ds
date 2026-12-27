@@ -131,10 +131,18 @@ Explore more projects in my [GitHub repositories](https://github.com/mohitkadam-
 
 ---
 
-## Connect With Me
+## Contact
 
-I'm open to internship opportunities, collaborative projects and opportunities to learn and grow.
+**Mohit Kadam**  
+BSc Data Science Undergraduate  
+Dr. Babasaheb Ambedkar Marathwada University (BAMU)
 
-\<p align="center">   \<a href="mailto\:mohitkadam252\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-2563EB?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-2563EB?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://github.com/mohitkadam-ds](https://github.com/mohitkadam-ds)">     \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
+**Email:** mohitkadam252@gmail.com  
+**Location:** Maharashtra, India  
+**Availability:** Open to Internship Opportunities and Collaboration
 
-\<p align="center">   \<i>Think deeply. Build intelligently. Keep improving.\</i> \</p>
+---
+
+<p align="center">
+  <i>Always curious. Always learning. Always building.</i>
+</p>
