@@ -25,6 +25,7 @@ I enjoy working across the development process — from understanding a problem 
 - Experienced with WAMP Server, Apache and phpMyAdmin for local development.
 - Interested in collaborative projects, internships and continuous learning.
 
+---
 ## Technical Skills
 
 | Category | Technologies |
