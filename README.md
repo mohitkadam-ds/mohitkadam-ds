@@ -42,6 +42,7 @@ I enjoy working across the development process — from understanding a problem 
   <img src="https://skillicons.dev/icons?i=python,php,mysql,html,css,js,git,github,vscode" alt="Technology stack" />
 </p>
 
+---
 ## Featured Projects
 
 ### 01 · VITACITY
