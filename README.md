@@ -26,21 +26,19 @@ I enjoy working across the development process — from understanding a problem 
 
 ## Technical Skills
 
-| Category                | Technologies                 |
-| ----------------------- | ---------------------------- |
-| Programming             | Python, SQL, PHP             |
-| Data Analysis           | Pandas, NumPy                |
-| Data Visualization      | Matplotlib, Power BI, Excel  |
-| Web Development         | HTML, CSS, JavaScript        |
-| Databases               | MySQL, phpMyAdmin            |
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL, PHP |
+| Data Analysis | Pandas, NumPy |
+| Data Visualization | Matplotlib, Power BI, Excel |
+| Web Development | HTML, CSS, JavaScript |
+| Databases | MySQL, phpMyAdmin |
 | Development Environment | WAMP Server, Apache, VS Code |
-| Version Control         | Git, GitHub                  |
+| Version Control | Git, GitHub |
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,php,mysql,html,css,js,git,github,vscode](https://skillicons.dev/icons?i=python,php,mysql,html,css,js,git,github,vscode)" alt="Technology stack" />
-\</p>
-
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,php,mysql,html,css,js,git,github,vscode" alt="Technology stack" />
+</p>
 
 ## Featured Projects
 
